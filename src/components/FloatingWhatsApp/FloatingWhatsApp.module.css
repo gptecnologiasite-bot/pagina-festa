@@ -1,0 +1,26 @@
+.floatButton {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  background-color: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  z-index: 100;
+  transition: transform var(--transition-normal), background-color var(--transition-fast);
+  text-decoration: none;
+}
+
+.floatButton:hover {
+  transform: scale(1.1);
+  background-color: #1ebe5d;
+}
+
+.icon {
+  font-size: 2rem;
+}
